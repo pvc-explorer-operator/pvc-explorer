@@ -182,7 +182,7 @@ func (r *PVCExplorerReconciler) Reconcile(ctx context.Context, req ctrl.Request)
 			if err := r.Patch(ctx, explorer, patch); err != nil {
 				return ctrl.Result{}, fmt.Errorf("sleeping idle agent: %w", err)
 			}
-			return ctrl.Result{Requeue: true}, nil
+			return ctrl.Result{RequeueAfter: agentRequeueAfter}, nil
 		}
 	}
 
