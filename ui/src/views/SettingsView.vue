@@ -19,7 +19,7 @@
       </div>
       <div class="flex justify-between mb-4">
         <span class="text-muted-color">Dark Mode:</span>
-        <InputSwitch :modelValue="isDarkTheme" @update:modelValue="toggleDarkMode" />
+        <ToggleSwitch :modelValue="isDarkTheme" @update:modelValue="toggleDarkMode" />
       </div>
     </div>
 
@@ -34,7 +34,7 @@ import { useRouter } from 'vue-router'
 import { useAuthStore } from '../stores/authStore'
 import Button from 'primevue/button'
 import Message from 'primevue/message'
-import InputSwitch from 'primevue/inputswitch'
+import ToggleSwitch from 'primevue/toggleswitch'
 import { useLayout } from '../layout/composables/layout'
 
 const authStore = useAuthStore()

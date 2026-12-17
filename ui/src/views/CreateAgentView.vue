@@ -8,11 +8,11 @@
         </div>
         <div class="flex flex-column gap-2">
           <label for="namespace" class="font-medium text-sm">Namespace</label>
-          <Dropdown id="namespace" v-model="namespace_" :options="namespaces" placeholder="Select namespace" />
+          <Select id="namespace" v-model="namespace_" :options="namespaces" placeholder="Select namespace" />
         </div>
         <div class="flex flex-column gap-2">
           <label for="pvc" class="font-medium text-sm">PVC</label>
-          <Dropdown id="pvc" v-model="pvc" :options="pvcs" placeholder="Select PVC" />
+          <Select id="pvc" v-model="pvc" :options="pvcs" placeholder="Select PVC" />
         </div>
         <div class="flex flex-column gap-2">
           <label for="idleTimeout" class="font-medium text-sm">Idle Timeout (minutes)</label>
@@ -39,7 +39,7 @@ import { useRouter } from 'vue-router'
 import { useAuthStore } from '../stores/authStore'
 import InputText from 'primevue/inputtext'
 import InputNumber from 'primevue/inputnumber'
-import Dropdown from 'primevue/dropdown'
+import Select from 'primevue/select'
 import Checkbox from 'primevue/checkbox'
 import Button from 'primevue/button'
 

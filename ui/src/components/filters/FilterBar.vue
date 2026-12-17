@@ -16,7 +16,7 @@
       </div>
 
       <!-- Namespace select -->
-      <Dropdown v-model="namespaceFilter" :options="namespaceOptions" placeholder="Namespace" class="filter-dropdown" @change="onNamespaceChange" />
+      <Select v-model="namespaceFilter" :options="namespaceOptions" placeholder="Namespace" class="filter-dropdown" @change="onNamespaceChange" />
 
       <!-- Count & Clear -->
       <span class="text-muted-color text-sm ml-auto">{{ shown }}/{{ total }} shown</span>
@@ -30,7 +30,7 @@
 import { ref, computed, watch } from 'vue'
 import { apiFetch } from '@/composables/useAuth'
 import Checkbox from 'primevue/checkbox'
-import Dropdown from 'primevue/dropdown'
+import Select from 'primevue/select'
 import Tag from 'primevue/tag'
 import Button from 'primevue/button'
 import IconField from 'primevue/iconfield'
