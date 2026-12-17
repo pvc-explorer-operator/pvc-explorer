@@ -16,7 +16,7 @@
     "primeicons": "^7.0.0",
     "primevue": "^4.5.5",
     "vue": "^3.5.42",
-    "vue-router": "^5.1.0"
+    "vue-router": "^5.7.2"
   },
   "devDependencies": {
     "@types/node": "^26.5.1",
@@ -25,7 +25,7 @@
     "@vue/tsconfig": "^0.9.1",
     "typescript": "~6.0.2",
     "vite": "^8.4.4",
-    "vue-tsc": "^3.3.4",
+    "vue-tsc": "^3.4.3",
     "ws": "^8.23.3"
   },
   "overrides": {
