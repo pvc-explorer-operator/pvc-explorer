@@ -16,7 +16,7 @@
     "primeicons": "^8.1.0",
     "primevue": "^5.0.6",
     "vue": "^3.5.42",
-    "vue-router": "^5.7.2"
+    "vue-router": "^5.7.5"
   },
   "devDependencies": {
     "@types/node": "^26.5.1",
