@@ -25,7 +25,7 @@
     "@vue/tsconfig": "^0.9.1",
     "typescript": "~6.0.2",
     "vite": "^8.4.4",
-    "vue-tsc": "^3.4.3",
+    "vue-tsc": "^3.4.4",
     "ws": "^8.23.3"
   },
   "overrides": {
